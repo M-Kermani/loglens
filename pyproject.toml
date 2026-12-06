@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loglens"
+version = "0.1.0"
+description = "Small CLI that analyzes web-server access logs and flags suspicious activity."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Mohammad Arjmand Kermani" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+loglens = "loglens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["loglens*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
